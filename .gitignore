@@ -1,0 +1,27 @@
+# Local configuration, credentials, and editor state
+.env
+.env.*
+*.pem
+*.key
+.openai/
+.codex/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated research, local copies, and work files
+Research 버전관리/
+version mgmt/
+*.docx
+*.hwp
+*.hwpx
+*.pdf
+*.zip
+*.tar.gz
+*.log
+audit/
+demo-video/
+hwpx-plugin-install/
+sites/
+node_modules/
